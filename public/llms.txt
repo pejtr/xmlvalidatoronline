@@ -1,0 +1,14 @@
+# XML Validator Online
+
+> Browser-based XML validation, formatting, sitemap generation and feed-checking tools.
+
+Base URL: https://xmlvalidatoronline.com/
+
+## Public pages
+
+- [Homepage](https://xmlvalidatoronline.com/)
+
+
+## Further information
+
+- [Extended public guide](https://xmlvalidatoronline.com/llms-full.txt)
