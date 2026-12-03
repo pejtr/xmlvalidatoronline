@@ -1,0 +1,12 @@
+# XML Validator Online
+
+> Browser-based XML validation, formatting, sitemap generation and feed-checking tools.
+
+Base URL: https://xmlvalidatoronline.com/
+
+The website offers XML and sitemap utilities for developers and QA engineers. Consult the current interface for supported operations and limitations. A well-formed XML document does not necessarily meet a particular feed specification or schema.
+
+## Public pages
+
+- [Homepage](https://xmlvalidatoronline.com/)
+
